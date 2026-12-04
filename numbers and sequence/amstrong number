@@ -1,0 +1,31 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+     Scanner sc = new Scanner(System.in);
+     System.out.print("Enter a number: ");
+     int x=sc.nextInt(),c=0;
+     int h=x,s=0;
+     int n=x;
+     while(n>0){
+      n=n/10;
+      c=c+1;
+     }
+     while(x>0){
+      int i=x%10;
+      int k=1;
+      for(int j=1;j<=c;j++){
+        k*=i;
+      }
+      x=x/10;
+      s+=k;
+     }
+     if(s==h){
+      System.out.print("Its an Amstrong number");
+     }
+     else{
+      System.out.print("It is not an Amstrong number");
+
+     }
+    }
+}
