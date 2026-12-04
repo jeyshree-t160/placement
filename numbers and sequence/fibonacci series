@@ -1,0 +1,16 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+     Scanner sc = new Scanner(System.in);
+     System.out.print("Enter a number: ");
+     int x=sc.nextInt(),f=0,s=1,nxt=0;
+     System.out.print(f+" "+s+" ");
+     for(int i=3;i<=x;i++){
+      nxt=f+s;
+      f=s;
+      s=nxt;
+      System.out.print(nxt+" ");
+     }
+    }
+}
