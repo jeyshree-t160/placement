@@ -1,0 +1,25 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+      String s=sc.nextLine();
+      String y=sc.nextLine();
+      if(s.length()!=y.length()){
+        System.out.print("Invalid strings!!");
+        return;
+      }
+      char[] a=s.toCharArray();
+      char[] b=y.toCharArray();
+      Arrays.sort(a);
+      Arrays.sort(b);
+      if(Arrays.equals(a,b)){
+        System.out.print("Anagram");
+      }
+      else{
+        System.out.print("Not an anagram");
+      }
+      
+
+    }
+}
