@@ -1,0 +1,17 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc= new Scanner(System.in);
+      String s=sc.nextLine();
+      String y=sc.nextLine();
+      char x=0;
+      for(int i=0;i<s.length();i++){
+        x^=s.charAt(i);
+      }
+      for(int i=0;i<y.length();i++){
+        x^=y.charAt(i);
+      }
+      System.out.print(x);
+    }
+}
